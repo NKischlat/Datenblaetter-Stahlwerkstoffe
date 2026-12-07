@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Übersicht und direkter Zugriff auf vier Datenblätter für Einsatz- und Vergütungsstähle sowie Kaltarbeitsstähle.">
+  <title>Datenblätter – Wärmebehandlung von Metallen</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2939;
+      --muted: #596579;
+      --line: #d7dee8;
+      --paper: #ffffff;
+      --canvas: #f3f6fa;
+      --accent: #145da0;
+      --accent-hover: #0e477b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { width: min(940px, calc(100% - 32px)); margin: 48px auto; }
+    header { margin-bottom: 28px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.35rem); line-height: 1.15; }
+    header p { margin: 0; color: var(--muted); }
+    .group { margin-top: 26px; }
+    h2 { margin: 0 0 12px; font-size: 1.15rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 14px; }
+    article {
+      display: flex; flex-direction: column; align-items: flex-start;
+      min-height: 174px; padding: 20px; background: var(--paper);
+      border: 1px solid var(--line); border-radius: 12px;
+      box-shadow: 0 2px 8px rgb(22 34 51 / 4%);
+    }
+    .grade { margin: 0 0 5px; font-size: 1.14rem; font-weight: 700; }
+    .detail { margin: 0 0 4px; color: var(--muted); }
+    .source { margin: 0 0 16px; color: var(--muted); font-size: .9rem; }
+    a.button {
+      display: inline-flex; align-items: center; gap: 8px; margin-top: auto;
+      padding: 9px 14px; border-radius: 7px; background: var(--accent);
+      color: white; font-weight: 650; text-decoration: none;
+    }
+    a.button:hover { background: var(--accent-hover); }
+    a.button:focus-visible { outline: 3px solid #8fc5f5; outline-offset: 3px; }
+    footer { margin-top: 28px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 520px) { main { margin: 28px auto; } article { min-height: 0; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Datenblätter – Stahlwerkstoffe</h1>
+      <p>Wählen Sie einen Werkstoff aus, um das zugehörige PDF-Datenblatt in einem neuen Browser-Tab zu öffnen.</p>
+    </header>
+
+    <section class="group" aria-labelledby="swisssteel-title">
+      <h2 id="swisssteel-title">Swiss Steel Group</h2>
+      <div class="cards">
+        <article>
+          <p class="grade">1.1181 / 1.1180</p>
+          <p class="detail">C35E / C35R</p>
+          <p class="source">Datenblatt von Swiss Steel Group</p>
+          <a class="button" href="https://swisssteel-group.com/content-media/documents/Data-Sheets/Engineering-Steel/1.1181_1.1180_de.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">Datenblatt öffnen <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="grade">1.2162</p>
+          <p class="detail">21MnCr5</p>
+          <p class="source">Datenblatt von Dörrenberg Edelstahl</p>
+          <a class="button" href="https://www.doerrenberg.com/fileadmin/special_steel/files/pdf_de_produkte_neues-design/Kaltarbeitsstahl/1.2162_de.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">Datenblatt öffnen <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="doerrenberg-title">
+      <h2 id="doerrenberg-title">Dörrenberg Edelstahl</h2>
+      <div class="cards">
+        <article>
+          <p class="grade">1.1191 / 1.1201</p>
+          <p class="detail">C45E / C45R</p>
+          <p class="source">Datenblatt von Swiss Steel Group</p>
+          <a class="button" href="https://swisssteel-group.com/content-media/documents/Data-Sheets/Engineering-Steel/1.1191_1.1201_de.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">Datenblatt öffnen <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="grade">1.1730</p>
+          <p class="detail">C45U</p>
+          <p class="source">Datenblatt von Dörrenberg Edelstahl</p>
+          <a class="button" href="https://www.doerrenberg.com/fileadmin/special_steel/files/pdf_de_produkte_neues-design/Kaltarbeitsstahl/1.1730_de.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">Datenblatt öffnen <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <footer>Die PDFs werden direkt von den jeweiligen Herstellerseiten geladen. Zum Öffnen ist eine Internetverbindung erforderlich.</footer>
+  </main>
+</body>
+</html>
+
+
